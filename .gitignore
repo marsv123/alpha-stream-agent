@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Secret credentials file
+.env
+
+# Local data and session files
+data/
+*.session
+
+# NEW: PyInstaller output folders
+/build
+/dist
+*.spec
